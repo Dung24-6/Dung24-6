@@ -1622,3 +1622,7 @@ Harriet Lerner
 _**Character develops itself in the stream of life.**_
 
 Johann Wolfgang von Goethe
+
+_**A friend is a gift you give yourself.**_
+
+Robert Louis Stevenson
