@@ -1626,3 +1626,7 @@ Johann Wolfgang von Goethe
 _**A friend is a gift you give yourself.**_
 
 Robert Louis Stevenson
+
+_**If you were to offer a thirsty man all wisdom, you would not please him more than if you gave him a drink.**_
+
+Sophocles
