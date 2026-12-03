@@ -1638,3 +1638,7 @@ Arthur C. Clarke
 _**Let me tell you the secret that has led me to my goal: my strength lies solely in my tenacity.**_
 
 Louis Pasteur
+
+_**Good people are good because they've come to wisdom through failure. We get very little wisdom from success, you know.**_
+
+William Saroyan
