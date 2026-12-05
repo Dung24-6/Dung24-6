@@ -1646,3 +1646,7 @@ William Saroyan
 _**We do not quit playing because we grow old, we grow old because we quit playing.**_
 
 Oliver Wendell Holmes Jr.
+
+_**Friends are those rare people who ask how we are and then wait to hear the answer.**_
+
+Ed Cunningham
