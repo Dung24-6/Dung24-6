@@ -1650,3 +1650,7 @@ Oliver Wendell Holmes Jr.
 _**Friends are those rare people who ask how we are and then wait to hear the answer.**_
 
 Ed Cunningham
+
+_**We need to find the courage to say NO to the things and people that are not serving us if we want to rediscover ourselves and live our lives with authenticity.**_
+
+Barbara De Angelis
