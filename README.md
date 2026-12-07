@@ -1654,3 +1654,7 @@ Ed Cunningham
 _**We need to find the courage to say NO to the things and people that are not serving us if we want to rediscover ourselves and live our lives with authenticity.**_
 
 Barbara De Angelis
+
+_**The greatest part of our happiness depends on our dispositions, not our circumstances.**_
+
+Martha Washington
