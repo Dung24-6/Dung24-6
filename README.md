@@ -1658,3 +1658,7 @@ Barbara De Angelis
 _**The greatest part of our happiness depends on our dispositions, not our circumstances.**_
 
 Martha Washington
+
+_**It all depends on how we look at things, and not how they are in themselves.**_
+
+Carl Jung
