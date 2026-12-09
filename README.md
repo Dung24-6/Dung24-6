@@ -1662,3 +1662,7 @@ Martha Washington
 _**It all depends on how we look at things, and not how they are in themselves.**_
 
 Carl Jung
+
+_**Do one thing every day that scares you.**_
+
+Eleanor Roosevelt
