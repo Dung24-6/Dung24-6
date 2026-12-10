@@ -1666,3 +1666,7 @@ Carl Jung
 _**Do one thing every day that scares you.**_
 
 Eleanor Roosevelt
+
+_**Six essential qualities that are the key to success: Sincerity, personal integrity, humility, courtesy, wisdom, charity.**_
+
+William C. Menninger
