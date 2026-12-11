@@ -1670,3 +1670,7 @@ Eleanor Roosevelt
 _**Six essential qualities that are the key to success: Sincerity, personal integrity, humility, courtesy, wisdom, charity.**_
 
 William C. Menninger
+
+_**You can only grow if you're willing to feel awkward and uncomfortable when you try something new.**_
+
+Brian Tracy
