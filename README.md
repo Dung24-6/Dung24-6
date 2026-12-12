@@ -1674,3 +1674,7 @@ William C. Menninger
 _**You can only grow if you're willing to feel awkward and uncomfortable when you try something new.**_
 
 Brian Tracy
+
+_**It is not enough to have a good mind; the main thing is to use it well.**_
+
+René Descartes
