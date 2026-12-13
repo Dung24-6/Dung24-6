@@ -1678,3 +1678,7 @@ Brian Tracy
 _**It is not enough to have a good mind; the main thing is to use it well.**_
 
 René Descartes
+
+_**Friendship marks a life even more deeply than love. Love risks degenerating into obsession, friendship is never anything but sharing.**_
+
+Elie Wiesel
