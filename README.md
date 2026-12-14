@@ -1682,3 +1682,7 @@ René Descartes
 _**Friendship marks a life even more deeply than love. Love risks degenerating into obsession, friendship is never anything but sharing.**_
 
 Elie Wiesel
+
+_**If you cannot do great things, do small things in a great way.**_
+
+Napoleon Hill
