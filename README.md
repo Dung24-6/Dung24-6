@@ -1686,3 +1686,7 @@ Elie Wiesel
 _**If you cannot do great things, do small things in a great way.**_
 
 Napoleon Hill
+
+_**It is more shameful to distrust our friends than to be deceived by them.**_
+
+Confucius
