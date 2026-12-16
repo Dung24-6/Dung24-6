@@ -1690,3 +1690,7 @@ Napoleon Hill
 _**It is more shameful to distrust our friends than to be deceived by them.**_
 
 Confucius
+
+_**It has never been my object to record my dreams, just to realize them.**_
+
+Man Ray
