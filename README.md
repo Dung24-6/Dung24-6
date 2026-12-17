@@ -1694,3 +1694,7 @@ Confucius
 _**It has never been my object to record my dreams, just to realize them.**_
 
 Man Ray
+
+_**If one is lucky, a solitary fantasy can totally transform one million realities.**_
+
+Maya Angelou
