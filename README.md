@@ -1698,3 +1698,7 @@ Man Ray
 _**If one is lucky, a solitary fantasy can totally transform one million realities.**_
 
 Maya Angelou
+
+_**I think somehow, we learn who we really are and then live with that decision.**_
+
+Eleanor Roosevelt
