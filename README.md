@@ -1702,3 +1702,7 @@ Maya Angelou
 _**I think somehow, we learn who we really are and then live with that decision.**_
 
 Eleanor Roosevelt
+
+_**Only I can change my life. No one can do it for me.**_
+
+Carol Burnett
