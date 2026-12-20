@@ -1706,3 +1706,7 @@ Eleanor Roosevelt
 _**Only I can change my life. No one can do it for me.**_
 
 Carol Burnett
+
+_**A wise man will make more opportunities than he finds.**_
+
+Francis Bacon
