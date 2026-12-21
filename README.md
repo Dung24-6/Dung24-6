@@ -1710,3 +1710,7 @@ Carol Burnett
 _**A wise man will make more opportunities than he finds.**_
 
 Francis Bacon
+
+_**You're never a loser until you quit trying.**_
+
+Mike Ditka
