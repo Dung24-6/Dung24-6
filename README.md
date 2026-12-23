@@ -1718,3 +1718,7 @@ Mike Ditka
 _**I think people who are creative are the luckiest people on earth. I know that there are no shortcuts, but you must keep your faith in something Greater than you and keep doing what you love. Do what you love, and you will find the way to get it out to the world.**_
 
 Judy Collins
+
+_**Moral excellence comes about as a result of habit. We become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts.**_
+
+Aristotle
