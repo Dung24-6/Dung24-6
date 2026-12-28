@@ -1738,3 +1738,7 @@ Anaïs Nin
 _**I'd rather regret the things I've done than regret the things I haven't done.**_
 
 Lucille Ball
+
+_**Life is divided into the horrible and the miserable.**_
+
+Woody Allen
