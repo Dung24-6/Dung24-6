@@ -1742,3 +1742,7 @@ Lucille Ball
 _**Life is divided into the horrible and the miserable.**_
 
 Woody Allen
+
+_**Do something wonderful, people may imitate it.**_
+
+Albert Schweitzer
