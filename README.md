@@ -1746,3 +1746,7 @@ Woody Allen
 _**Do something wonderful, people may imitate it.**_
 
 Albert Schweitzer
+
+_**I don't want to achieve immortality through my work... I want to achieve it through not dying.**_
+
+Woody Allen
