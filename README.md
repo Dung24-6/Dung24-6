@@ -1750,3 +1750,7 @@ Albert Schweitzer
 _**I don't want to achieve immortality through my work... I want to achieve it through not dying.**_
 
 Woody Allen
+
+_**The problem with Google is you have 360 degrees of omnidirectional information on a linear basis, but the algorithms for irony and ambiguity are not there. And those are the algorithms of wisdom.**_
+
+William Hurt
