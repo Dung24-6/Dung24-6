@@ -1754,3 +1754,7 @@ Woody Allen
 _**The problem with Google is you have 360 degrees of omnidirectional information on a linear basis, but the algorithms for irony and ambiguity are not there. And those are the algorithms of wisdom.**_
 
 William Hurt
+
+_**Without this playing with fantasy no creative work has ever yet come to birth. The debt we owe to the play of the imagination is incalculable.**_
+
+Carl Jung
